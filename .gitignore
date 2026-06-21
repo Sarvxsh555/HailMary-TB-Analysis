@@ -1,0 +1,59 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Runtime and clinical data
+backend/data/*
+!backend/data/.gitkeep
+!backend/data/outputs/
+!backend/data/outputs/.gitkeep
+!backend/data/uploads/
+!backend/data/uploads/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# ML artifacts and local caches
+*.pt
+*.pth
+*.onnx
+*.h5
+*.hdf5
+outputs/
+!backend/data/outputs/
+!backend/data/outputs/.gitkeep
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+frontend/android/.gradle/
+frontend/android/local.properties
+frontend/ios/Flutter/ephemeral/
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.swp
+*.log
